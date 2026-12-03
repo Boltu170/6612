@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOD006612 Financial Management – Exam Revision</title>
+<style>
+:root{--bg:#f6f8f7;--card:#fff;--ink:#17262b;--mute:#5b6b70;--line:#d5dfdc;--acc:#0b5d68;--good:#1e7a46;--gbg:#e3f4ea;--bad:#a8322d;--bbg:#fbe6e4;--sel:#dcecef}
+@media (prefers-color-scheme:dark){:root{--bg:#10191b;--card:#17252a;--ink:#e7efee;--mute:#9db0b3;--line:#2c4046;--acc:#6cc3cf;--good:#6fd09a;--gbg:#173826;--bad:#f09a94;--bbg:#40201e;--sel:#1f3d44}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Georgia,"Times New Roman",serif}
+header{padding:20px 16px 8px;max-width:820px;margin:auto}
+h1{font-size:1.5rem;margin:0 0 4px}header p{margin:0;color:var(--mute);font-family:system-ui,sans-serif;font-size:.9rem}
+nav{display:flex;gap:6px;flex-wrap:wrap;max-width:820px;margin:8px auto;padding:0 16px;font-family:system-ui,sans-serif}
+nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px;border-radius:6px;font:inherit;font-size:.9rem;cursor:pointer}
+nav button.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+main{max-width:820px;margin:auto;padding:0 16px 60px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;margin:12px 0}
+.card h4{margin:0 0 6px;font-size:1rem}small,.ctx{color:var(--mute)}
+.ctx{font-size:.9rem;background:var(--bg);padding:8px;border-radius:6px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;font:inherit;cursor:pointer}
+.opt.sel{background:var(--sel);border-color:var(--acc)}.opt.good{background:var(--gbg);border-color:var(--good)}.opt.bad{background:var(--bbg);border-color:var(--bad)}
+.fb{margin-top:8px;font-size:.95rem}.fb b{font-family:system-ui,sans-serif}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-family:system-ui,sans-serif;margin:10px 0}
+.bar button,.go{background:var(--acc);color:var(--bg);border:0;padding:9px 14px;border-radius:6px;font:inherit;cursor:pointer}
+.bar select,input{padding:7px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;max-width:100%}
+#timer{font-size:1.6rem;font-variant-numeric:tabular-nums;font-weight:bold}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0}summary{cursor:pointer;font-weight:bold}
+table{border-collapse:collapse;font-size:.9rem;margin:8px 0;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:4px 8px;text-align:right}th:first-child,td:first-child{text-align:left}
+.f li{margin:6px 0}code{background:var(--bg);padding:1px 4px;border-radius:4px}
+label{display:block;margin:6px 0;font-family:system-ui,sans-serif;font-size:.9rem}
+.pg div{margin:8px 0;font-family:system-ui,sans-serif}.pg i{display:block;height:10px;background:var(--acc);border-radius:5px}
+</style>
+</head>
+<body>
+<header><h1>MOD006612 Financial Management</h1><p>Exam revision: mock paper, practice, step-by-step answers. Working is shown for every question.</p></header>
+<nav id="nav"></nav>
+<main>
+<section id="mock">
+ <div class="card"><div class="bar"><span id="timer">3:15:00</span><button id="tgo">Start</button><button id="trs">Reset</button></div>
+ <small>Real order: Section A MCQs (about 20 min), Section B scenarios (about 20 min), Section C long questions (rest of the time). Answers show when you press Mark paper.</small></div>
+ <h3>Section A: Multiple choice</h3><div id="m1"></div>
+ <h3>Section B: Scenarios</h3><div id="m2"></div>
+ <h3>Section C: Long questions (NPV, IRR, WACC)</h3><div id="m3"></div>
+ <div class="bar"><button id="mark">Mark paper</button><b id="score"></b></div>
+</section>
+<section id="prac">
+ <div class="bar"><select id="topic"></select><button id="go">Shuffle and start</button></div><div id="pq"></div>
+</section>
+<section id="long"></section>
+<section id="forms">
+<div class="card"><ul class="f">
+<li>CAPM: <code>Kj = Rf + β(Km − Rf)</code></li>
+<li>Dividend valuation: <code>P0 = D1/(Ke − g)</code>, <code>Ke = D1/P0 + g</code>, <code>D1 = D0 × (1+g)</code></li>
+<li>Preferred stock: <code>Kp = Dp/(Pp − F)</code>. No growth, so price = dividend ÷ required return.</li>
+<li>Rights-on: <code>R = (M0 − S)/(N+1)</code>. Ex-rights: <code>R = (Me − S)/N</code></li>
+<li>WACC = sum of (cost × weight)</li>
+<li>NPV = PV of inflows − PV of outflows, discounted at the cost of capital</li>
+<li>IRR = R1 + NPV1 × (R2 − R1)/(NPV1 − NPV2). R1 gives a positive NPV, R2 a negative NPV.</li>
+<li>Cost of missing a discount = d/(100 − d) × 360/(final due date − discount period)</li>
+<li>EOQ = √(2SO/C)</li>
+<li>Campaign question: investment = sales ÷ turnover. Income = sales − costs, then tax. ROI = after-tax income ÷ total investment, compared with WACC (accept only if ROI is higher).</li>
+<li>Stock dividend: shares × (1 + %). Dividend per share = total dividend ÷ new share count.</li>
+<li>Ex-dividend price falls by the dividend per share.</li></ul></div>
+</section>
+<section id="calc">
+<div class="card"><h4>NPV and IRR calculator</h4>
+<label>Initial outlay (£) <input id="i0" value="2000000"></label>
+<label>Cash flows years 1, 2, 3… (comma separated) <input id="cf" value="390000,605260,1043999,426958" size="40"></label>
+<label>Discount rate (%) <input id="r" value="10" size="5"></label>
+<button class="go" id="c1">Calculate</button><p id="o1"></p></div>
+<div class="card"><h4>Campaign calculator (turnover ratios, ROI vs WACC)</h4>
+<label>Sales (£) <input id="s" value="1200000"></label>
+<label>Turnovers: receivables / inventory / plant <input id="t1" value="2.8" size="4"> <input id="t2" value="3" size="4"> <input id="t3" value="1.7" size="4"></label>
+<label>Collection % / production and selling % / inventory carrying % / depreciation % / tax % <input id="p" value="5,70,3.5,6,28" size="18"></label>
+<label>Cost % and weight %, three lines as ke,we,kd,wd,kp,wp <input id="w" value="16,50,10,30,12.5,20" size="24"></label>
+<label>Inventory divided by <select id="ib"><option value="c">production and selling costs (Smart Dynamics sample)</option><option value="s">sales (revision answer)</option></select></label>
+<button class="go" id="c2">Calculate</button><div id="o2"></div></div>
+</section>
+<section id="prog"></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),fmt=n=>'£'+Math.round(n).toLocaleString('en-GB');
+const Q=[
+{t:'Cost of equity',q:'Rf 7%, Km 10%, beta 1.6, D1 £0.70, P0 £19, g 8%. Which statement is correct?',m:2,o:['CAPM and dividend valuation returns are both below 19%','They are always exactly the same','Both are above 16%','CAPM return is exactly 15%'],a:0,ex:'CAPM: 7% + 1.6 × (10% − 7%) = 11.8%. Dividend valuation: 0.70/19 + 8% = 3.68% + 8% = 11.68%. Both are below 19%, so the first option is correct.',mis:'Using Km instead of (Km − Rf), or forgetting to add g to the dividend yield.'},
+{t:'Dividends',q:'Stock is £40 the day before ex-dividend. Annual yield 3%, paid quarterly. Price on the ex-dividend date?',m:2,o:['£39.30','£39.70','£39.60','£39.75'],a:1,ex:'Annual dividend = 3% × 40 = £1.20. Quarterly = 1.20 ÷ 4 = £0.30. The price falls by the dividend: 40 − 0.30 = £39.70.',mis:'Deducting the full annual dividend (£1.20).'},
+{t:'Financial structure',q:'EBIT £750,000, assets £1,200,000, tax 40%. Short-term debt 7.5%, long-term 9%. Change in earnings after tax if short-term debt is used?',m:2,o:['£10,000','£10,800','£18,000','£6,000'],a:1,ex:'Interest saving = (9% − 7.5%) × 1,200,000 = £18,000 before tax. After tax: 18,000 × (1 − 0.40) = £10,800.',mis:'Forgetting to apply (1 − tax rate).'},
+{t:'Foreign exchange',q:'All are accurate EXCEPT:',m:2,o:['Interest rate parity links interest rate differences to exchange rates','Trade balance is a national system recording transactions between residents and the rest of the world','PPP says exchange rates move with purchasing powers so purchasing power is comparable','A central bank may buy and sell currencies to stabilise its currency'],a:2,ex:'The key answer is the PPP statement. In the paper, PPP is described as exchange rates varying inversely with purchasing power, which is why the "move with" wording is judged wrong. Note: the trade balance option also describes the balance of payments, not the trade balance, so this question is poorly worded. Know both points.',mis:'Not reading the word EXCEPT.'},
+{t:'Financial intermediaries',q:'Financial intermediaries help asset transformation. They: 1. help gather information on businesses and monitor them; 2. lengthen the time to link fund suppliers with fund users; 3. adjust risk, maturity and transaction size.',m:2,o:['3 only','1 and 3','2 and 3','1 and 2'],a:1,ex:'Intermediaries gather information (1) and transform risk, maturity and size (3). Statement 2 is false: they shorten, not lengthen, the time to link savers and borrowers.',mis:'Accepting statement 2 because it sounds like a "process".'},
+{t:'Preferred stock',q:'Preferred shares pay £1.50 a year. Common share growth is 5%. Required return is 7%. Price of the preferred stock?',o:['£30.00','£22.50','£21.43','None of the above'],a:2,fix:1,ex:'Preferred dividends are fixed (no growth), so price = dividend ÷ required return = 1.50 ÷ 0.07 = £21.43.',mis:'Using the growth model: 1.50 ÷ (0.07 − 0.05) = £75. Growth is for common shares, not preferred.'},
+{t:'Rights issues',q:'Six rights buy one share at £60. Each right sells for £4. Ex-rights value of the stock?',o:['£74','£84','£94','£104'],a:1,ex:'Ex-rights formula R = (Me − S)/N. So 4 = (Me − 60)/6, giving Me − 60 = 24 and Me = £84.',mis:'Using N + 1 (that is the rights-on formula).'},
+{t:'Shareholder value',q:'Maximising shareholder value involves:',o:['Strategic growth of long-term value','Making increased earnings the central objective','Maximising profits each year','Paying nearly all profits as dividends'],a:0,ex:'The goal is the long-term value of the firm. Short-term profit or earnings alone can harm long-term value.',mis:'Equating shareholder value with short-term profit.'},
+{t:'Market efficiency',q:'Insiders trade profitably before favourable news is released. This violates which form of efficiency?',o:['Semistrong-form','Strong-form','Weak-form','Technical analysis'],a:1,ex:'Strong form says even private (insider) information is already in the price. Insiders profiting shows it is not. Semistrong covers public information only; weak covers past prices only.',mis:'Choosing semistrong. Insider information is private, not public.'},
+{t:'NPV and IRR',sc:1,q:'BHM buys machinery for £180,000 (straight line, 6 years) and invests £130,000 working capital (not recovered). Tax 20%, cost of capital 14%. Income before depreciation and tax, years 1 to 6: 90, 110, 135, 150, 170, 190 (£000). Annual cash flow in year 3?',m:5,o:['£52,750','£114,000','£90,000','£78,900'],a:1,ex:'Depreciation = 180,000 ÷ 6 = 30,000. Year 3: 135,000 − 30,000 = EBT 105,000. Tax 20% = 21,000. EAT = 84,000. Add back depreciation 30,000 = £114,000.',mis:'Forgetting to add depreciation back (it is not a cash cost).'},
+{t:'NPV and IRR',sc:1,q:'Using the same BHM data, what is the NPV?',m:5,o:['£52,750','£127,980','£90,000','£78,900'],a:1,ex:'Cash flows: 78,000; 94,000; 114,000; 126,000; 142,000; 158,000. Discount at 14% (0.877, 0.769, 0.675, 0.592, 0.519, 0.456): PVs 68,406; 72,286; 76,950; 74,592; 73,698; 72,048 = 437,980. Outlay 180,000 + 130,000 = 310,000. NPV = £127,980.',mis:'Leaving out working capital from the outlay, or using the cost of capital as a cash flow.'},
+{t:'Dividend policy',sc:1,q:'Metro Flavor: net income 26, 30, 22, 30, 30 (£m); profitable capex 12, 20, 10, 15, 17 (£m). Under the marginal principle of retained earnings, total cash dividends over 5 years?',m:5,o:['£29 million','£42 million','£64 million','£50 million'],a:2,ex:'Dividends = net income − capex each year: 14, 10, 12, 15, 13 = £64 million. Projects earn more than shareholders could, so retain what is needed and pay the rest.',mis:'Adding capex instead of subtracting it.'},
+{t:'Dividend policy',sc:1,q:'Payout 25% of net income; 15% stock dividend each year from year 2 to 5 (6 million shares at the start). Dividend per share for years 1 to 5?',m:5,o:['£1.20, £1.35, £1.01, £1.35, £1.35','£1.20, £1.24, £0.85, £1.01, £0.91','£1.08, £1.09, £0.69, £0.82, £0.71','£4.20, £4.37, £2.97, £3.60, £3.27'],a:2,ex:'Shares: 6.0m, 6.9m, 7.935m, 9.125m, 10.494m (× 1.15 each year from year 2). Dividends: 6.5m, 7.5m, 5.5m, 7.5m, 7.5m. Per share: 1.08, 1.09, 0.69, 0.82, 0.71.',mis:'Not increasing the share count by the stock dividend before dividing.'}];
+const LQ=[
+['Super Textiles (30 marks)','Make fabric in-house instead of importing from India. Cost £2m. Variable cost £12 vs India £20 (up 3% a year from year 1). Fixed £40,000 a year. Demand 50k, 70k, 110k, 45k. £6,000 shipping at end of year 4. No tax. Discount rate 10%.',
+`<p><b>(i) Savings.</b> Saving per unit = India price − £12, where India price = 20 × 1.03<sup>t</sup>.</p><table><tr><th>Year</th><th>India £</th><th>Saving/unit</th><th>Units</th><th>Savings</th></tr><tr><td>1</td><td>20.60</td><td>8.60</td><td>50,000</td><td>430,000</td></tr><tr><td>2</td><td>21.22</td><td>9.22</td><td>70,000</td><td>645,260</td></tr><tr><td>3</td><td>21.85</td><td>9.85</td><td>110,000</td><td>1,083,999</td></tr><tr><td>4</td><td>22.51</td><td>10.51</td><td>45,000</td><td>472,958</td></tr></table><p>Total savings = £2,632,217.</p>
+<p><b>(ii) Net savings.</b> Deduct fixed costs £40,000 a year, and £6,000 shipping in year 4: 390,000; 605,260; 1,043,999; 426,958.</p>
+<p><b>(iii) NPV at 10%.</b> Factors 0.909, 0.826, 0.751, 0.683. PVs: 354,510 + 499,945 + 784,044 + 291,612 = 1,930,111. NPV = 1,930,111 − 2,000,000 = <b>−£69,889</b>.</p>
+<p>IRR: at 8% NPV = +22,599; at 9% NPV = −24,489. IRR = 8 + 22,599 ÷ (22,599 + 24,489) × 1 = <b>8.48%</b>.</p>
+<p><b>(iv) Decision.</b> NPV is negative and IRR (8.48%) is below the 10% required rate. Reject on financial grounds.</p>
+<p><b>(v) Non-financial.</b> For: jobs for local graduates, shorter lead times, control of quality and supply, less exposure to Indian price and currency changes, good community and brand image. Against: dependence on scarce skilled engineers, demand falls in year 4, loss of flexibility, tax exemption does not outlast the short project life, risk of the estimates being wrong.</p>`],
+['Smart Dynamics (30 marks)','Campaign adds £1,200,000 credit sales. Turnovers: receivables 2.8, inventory 3.0, machinery 1.7. Collection costs 5%, production and selling 70%, inventory carrying 3.5%, depreciation 6%, tax 28%. Ke 16% (50%), Kd 10% (30%), Kp 12.5% (20%).',
+`<p><b>(i) Investment.</b> Receivables = 1,200,000 ÷ 2.8 = 428,571. Inventory = cost of sales (840,000) ÷ 3 = 280,000. Machinery = 1,200,000 ÷ 1.7 = 705,882. Total = <b>£1,414,454</b>.</p>
+<p><b>(ii) After-tax income.</b> Collection 60,000 + production and selling 840,000 + inventory carrying 9,800 (3.5% × 280,000) + depreciation 42,353 (6% × 705,882) = 952,153. Profit before tax = 1,200,000 − 952,153 = 247,847. Tax 28% = 69,397. After-tax income = <b>£178,450</b>.</p>
+<p><b>(iii) Decision.</b> WACC = 0.5 × 16% + 0.3 × 10% + 0.2 × 12.5% = 8 + 3 + 2.5 = <b>13.5%</b>. ROI = 178,450 ÷ 1,414,454 = <b>12.62%</b>. ROI is below WACC, so do not undertake the campaign.</p>`],
+['ZX Co (revision, 30 marks)','Investment £2.5m. Price £24.50 (up 2% a year), variable cost £9.70 and fixed £194,174.75 (both up 3% a year). Demand 50k, 65k, 100k, 40k. No tax. Nominal discount rate 9%.',
+`<p><b>Step 1: inflate each year.</b> Price = 24.50 × 1.02<sup>t</sup>, variable cost = 9.70 × 1.03<sup>t</sup>, fixed = 194,174.75 × 1.03<sup>t</sup>.</p><table><tr><th>Year</th><th>Cash flow</th><th>Factor 9%</th><th>PV</th></tr><tr><td>0</td><td>−2,500,000</td><td>1.000</td><td>−2,500,000</td></tr><tr><td>1</td><td>550,000</td><td>0.917</td><td>504,350</td></tr><tr><td>2</td><td>782,000</td><td>0.842</td><td>658,244</td></tr><tr><td>3</td><td>1,327,820</td><td>0.772</td><td>1,025,091</td></tr><tr><td>4</td><td>405,455</td><td>0.708</td><td>287,064</td></tr></table>
+<p><b>NPV</b> = 2,474,749 − 2,500,000 = <b>−£25,251</b>. Rounding prices to the nearest penny changes this by a few pounds.</p>
+<p><b>IRR.</b> At 8% NPV = +33,102; at 9% NPV = −25,251. IRR = 8 + 33,102 ÷ (33,102 + 25,251) = <b>8.57%</b>.</p>
+<p><b>Stakeholders.</b> Shareholders want positive NPV, but this one is slightly negative. Managers may favour it strategically. Employees may fear job losses from automation. Neighbours face more noise. Regulators and environmental groups may object. Financial, social and operational goals conflict.</p>`]];
+const TOP=[...new Set(Q.map(q=>q.t))];
+let P={};try{P=JSON.parse(localStorage.getItem('p')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('p',JSON.stringify(P))}catch(e){}};
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function card(q,n,instant,shuffle){
+ const d=document.createElement('div');d.className='card';
+ let o=q.o.map((t,i)=>({t,i}));if(shuffle&&!q.fix)o=sh(o);
+ d.innerHTML=`<h4>${n}. ${q.t} ${q.m?'<small>('+q.m+' marks)</small>':''}</h4><p>${q.q}</p>`;
+ const L=document.createElement('div'),F=document.createElement('div');F.className='fb';
+ o.forEach((x,k)=>{const b=document.createElement('button');b.className='opt';b.textContent=String.fromCharCode(65+k)+') '+x.t;b.dataset.i=x.i;
+  b.onclick=()=>{if(d.done)return;d.sel=x.i;L.querySelectorAll('.opt').forEach(e=>e.classList.remove('sel'));b.classList.add('sel');if(instant)d.reveal()};L.appendChild(b)});
+ d.reveal=()=>{if(d.done||d.sel===undefined)return;d.done=1;const ok=d.sel===q.a;d.ok=ok;const r=P[q.t]=P[q.t]||{a:0,c:0};r.a++;if(ok)r.c++;save();
+  L.querySelectorAll('.opt').forEach(e=>{e.disabled=true;if(+e.dataset.i===q.a)e.classList.add('good');else if(+e.dataset.i===d.sel)e.classList.add('bad')});
+  F.innerHTML=`<b>${ok?'Correct':'Not quite'}</b><br>${q.ex}${ok?'':'<br><i>Common mistake: '+q.mis+'</i>'}`};
+ d.append(L,F);return d}
+let mc=[];
+function buildMock(){mc=[];$('#m1').innerHTML='';$('#m2').innerHTML='';$('#score').textContent='';
+ Q.forEach((q,i)=>{const c=card(q,i+1,false,false);mc.push(c);$(q.sc?'#m2':'#m1').appendChild(c)})}
+$('#mark').onclick=()=>{mc.forEach(c=>c.reveal());const ok=mc.filter(c=>c.ok).length,an=mc.filter(c=>c.done).length;$('#score').textContent=`${ok} correct out of ${Q.length} (${an} answered)`};
+let sec=11700,iv=null;const tick=()=>{const h=sec/3600|0,m=(sec%3600)/60|0,s=sec%60;$('#timer').textContent=h+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')};
+$('#tgo').onclick=()=>{if(iv){clearInterval(iv);iv=null;$('#tgo').textContent='Resume'}else{$('#tgo').textContent='Pause';iv=setInterval(()=>{if(sec>0){sec--;tick()}else{clearInterval(iv)}},1000)}};
+$('#trs').onclick=()=>{clearInterval(iv);iv=null;sec=11700;tick();$('#tgo').textContent='Start';buildMock()};
+$('#topic').innerHTML='<option value="">All topics</option>'+TOP.map(t=>`<option>${t}</option>`).join('');
+$('#go').onclick=()=>{const t=$('#topic').value,l=sh(Q.filter(q=>!t||q.t===t));$('#pq').innerHTML='';l.forEach((q,i)=>$('#pq').appendChild(card(q,i+1,true,true)))};
+$('#long').innerHTML='<p><small>Try each question on paper first, then open the answer.</small></p>'+LQ.map(x=>`<div class="card"><h4>${x[0]}</h4><p>${x[1]}</p><details><summary>Show step-by-step answer</summary>${x[2]}</details></div>`).join('');
+const REQ=['<b>Required:</b> (i) total annual savings (5 marks); (ii) net annual savings after variable and fixed costs (5); (iii) NPV and IRR at 10% (10); (iv) is the investment financially acceptable? Justify (5); (v) non-financial aspects (5). Round to two decimals. Selling price £20.','<b>Required:</b> (i) investments in receivables, inventory and plant, and their sum (5 marks); (ii) impact on after-tax income (10); (iii) cost of capital, and does the return justify the campaign? (15). Round to two decimals.'];
+$('#m3').innerHTML='<p><small>Work these on paper first, then open the answer. Use the formula and table pages as in the real paper.</small></p>'+[0,1].map(i=>`<div class="card"><h4>Question ${'AB'[i]}: ${LQ[i][0]}</h4><p>${LQ[i][1]}</p><p>${REQ[i]}</p><details><summary>Show step-by-step answer</summary>${LQ[i][2]}</details></div>`).join('');
+function npv(c,i0,r){return c.reduce((s,x,t)=>s+x/Math.pow(1+r,t+1),-i0)}
+$('#c1').onclick=()=>{const c=$('#cf').value.split(',').map(Number),i0=+$('#i0').value,r=+$('#r').value/100;let lo=-.9,hi=2,irr='n/a';
+ if(npv(c,i0,lo)*npv(c,i0,hi)<0){for(let k=0;k<200;k++){const m=(lo+hi)/2;npv(c,i0,lo)*npv(c,i0,m)<=0?hi=m:lo=m}irr=((lo+hi)/2*100).toFixed(2)+'%'}
+ const n=npv(c,i0,r);$('#o1').innerHTML=`NPV = <b>${fmt(n)}</b> (${n>=0?'accept':'reject'}). IRR = <b>${irr}</b>. This uses exact factors, so it may differ by a few pounds from the exam tables.`};
+$('#c2').onclick=()=>{const s=+$('#s').value,t=[+$('#t1').value,+$('#t2').value,+$('#t3').value],p=$('#p').value.split(',').map(Number),w=$('#w').value.split(',').map(Number);
+ const cogs=s*p[1]/100,ar=s/t[0],iv2=($('#ib').value==='c'?cogs:s)/t[1],pe=s/t[2],inv=ar+iv2+pe;
+ const cost=s*p[0]/100+cogs+iv2*p[2]/100+pe*p[3]/100,ebt=s-cost,eat=ebt*(1-p[4]/100),roi=eat/inv*100,wacc=(w[0]*w[1]+w[2]*w[3]+w[4]*w[5])/100;
+ $('#o2').innerHTML=`<p>Receivables ${fmt(ar)}, inventory ${fmt(iv2)}, plant ${fmt(pe)}. Total investment <b>${fmt(inv)}</b>.<br>Total costs ${fmt(cost)}. Profit before tax ${fmt(ebt)}. After-tax income <b>${fmt(eat)}</b>.<br>ROI <b>${roi.toFixed(2)}%</b> vs WACC <b>${wacc.toFixed(2)}%</b>: ${roi>wacc?'accept':'reject'} the campaign.</p>`};
+function prog(){$('#prog').innerHTML='<div class="card pg"><h4>Your results by topic (this device)</h4>'+TOP.map(t=>{const r=P[t]||{a:0,c:0},pc=r.a?Math.round(r.c/r.a*100):0;return `<div>${t}: ${r.a?pc+'% ('+r.c+'/'+r.a+')':'not attempted'}<i style="width:${pc}%"></i></div>`}).join('')+'<p><small>Topics below 60% are the ones to revise next.</small></p><button class="go" id="rp">Clear progress</button></div>';
+ $('#rp').onclick=()=>{P={};save();prog()}}
+const TABS=[['mock','Mock exam'],['prac','Practice'],['long','Long questions'],['forms','Formulas'],['calc','Calculators'],['prog','Progress']];
+$('#nav').innerHTML=TABS.map(t=>`<button data-t="${t[0]}">${t[1]}</button>`).join('');
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===b.dataset.t));document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('on',x===b));if(b.dataset.t==='prog')prog()});
+buildMock();document.querySelector('#nav button').click();
+</script>
+</body>
+</html>
